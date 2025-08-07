@@ -1,0 +1,126 @@
+.new-task {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+button {
+  padding: 8px 16px;
+  cursor: pointer;
+  border: 0;
+  border-radius: 5px;
+  transition: all ease-in-out 300ms;
+}
+
+input[type="text"] {
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+}
+
+ul#task_list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+ul#task_list li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 4px 8px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: 0;
+}
+
+.todo-options {
+  margin-top: 1rem;
+}
+
+
+
+.light-theme {
+  button {
+    background-color: rgb(80, 80, 199);
+    color: white;
+  }
+
+  button:hover {
+    background-color: rgb(119, 119, 220);
+  }
+
+  input[type="text"] {
+    background-color: white;
+    color: black;
+  }
+  .counters {
+  text-align: center;
+  margin-bottom: 1rem;
+  background-color: #cbcbcb;
+  font-size: 18px;
+  color: #333;
+  transition: all ease-in-out 300ms;
+  
+ }
+
+  #divider {
+    background-color: rgb(0, 0, 0);
+    height: 4px;
+    margin: 1rem 0;
+
+  }
+
+}
+
+.dark-theme {
+  background-color: #121212;
+
+  button {
+    background-color: #656610;
+    color: black;
+  }
+
+  button:hover {
+    background-color: #96964a;
+  }
+
+  input[type="text"] {
+    background-color: #2c2c2c;
+    color: rgb(255, 255, 255);
+  }
+
+  li span,p {
+    color: white;
+  }
+
+  .counters p {
+    color: rgb(0, 0, 0);
+  }
+    .counters {
+  text-align: center;
+    margin: 1rem 0;
+  background-color: #535353;
+  font-size: 18px;
+  color: #333;
+  transition: all ease-in-out 300ms;
+  
+ } 
+    #divider {
+    background-color: #656610;
+    height: 4px;
+    margin: 1rem 0;
+    
+  }
+}

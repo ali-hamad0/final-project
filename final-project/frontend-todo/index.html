@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body id="page_body" class="light-theme">
+
+  <div class="new-task">
+    <input type="text" id="task_input" placeholder="Enter task..." />
+    <button id="add_btn" onclick="addTask()">Add</button>
+  </div>
+
+  <div class="counters">
+    <p id="total_tasks">Total Tasks: 0</p>
+    <p id="completed_tasks">Completed: 0</p>
+  </div>
+  <div id="divider" ></div>
+
+  <ul id="task_list"></ul>
+
+  <div class="todo-options">
+    <button onclick="toggleTheme()">Toggle Theme</button>
+    <button onclick="clearAllTasks()" class="clear-btn">Clear All</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
